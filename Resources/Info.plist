@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Crest</string>
+	<key>CFBundleDisplayName</key><string>Crest</string>
+	<key>CFBundleExecutable</key><string>Crest</string>
+	<key>CFBundleIdentifier</key><string>local.crest.Crest</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSCameraUsageDescription</key><string>Crest uses the camera only while the Mirror tab is open, for a quick check before a call. Nothing is recorded.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Crest records your microphone only when you choose to include it in a screen recording.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key><string>Crest shows today's events and your month in the notch.</string>
+	<key>NSCalendarsUsageDescription</key><string>Crest shows today's events and your month in the notch.</string>
+	<key>NSRemindersFullAccessUsageDescription</key><string>Crest lets you check off and add reminders from the notch.</string>
+	<key>NSRemindersUsageDescription</key><string>Crest lets you check off and add reminders from the notch.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Crest reads what is playing in Music and Spotify and controls playback.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>Crest shows the weather where you are.</string>
+	<key>NSLocationUsageDescription</key><string>Crest shows the weather where you are.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key><string>Crest shows when your AirPods, mouse or keyboard connect, with their battery.</string>
+	<key>NSContactsUsageDescription</key><string>Crest shows the sender's name on message alerts in the notch.</string>
+	<key>NSScreenCaptureUsageDescription</key><string>Crest takes screenshots and screen recordings when you ask it to.</string>
+</dict>
+</plist>
